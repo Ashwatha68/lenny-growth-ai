@@ -141,5 +141,3 @@ Frontend application will be accessible at `http://localhost:5173`.
 
 ---
 
-## 🎥 Video Demo & Submission
-- YouTube Demo Video: 
