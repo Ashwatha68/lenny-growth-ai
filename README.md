@@ -52,7 +52,6 @@ ANTHROPIC_API_KEY=your_anthropic_api_key_here
 OPENAI_API_KEY=your_openai_api_key_here
 
 # Database Configuration (Optional Remote PostgreSQL: Supabase / Railway)
-# If left blank or unset, automatically defaults to local SQLite database (lenny_growth.db)
 DATABASE_URL=
 ```
 
@@ -143,4 +142,4 @@ Frontend application will be accessible at `http://localhost:5173`.
 ---
 
 ## 🎥 Video Demo & Submission
-- YouTube Demo Video: *[Insert Video URL]*
+- YouTube Demo Video: 
